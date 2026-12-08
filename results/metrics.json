@@ -1,0 +1,248 @@
+{
+  "seed": 42,
+  "device": "mps",
+  "dataset": {
+    "rows_read": 50000,
+    "skipped_rows": 0,
+    "duplicate_rows": 418,
+    "usable_rows": 49582
+  },
+  "split_sizes": {
+    "train": 39665,
+    "validation": 4958,
+    "test": 4959
+  },
+  "vocabulary_size": 20002,
+  "max_vocab_size": 20000,
+  "max_length": 200,
+  "batch_size": 128,
+  "architectures": {
+    "rnn": {
+      "best_epoch": 6,
+      "best_validation_loss": 0.4935115583003553,
+      "training_seconds": 155.55349075002596,
+      "test_inference_seconds": 0.6634073330205865,
+      "parameter_count": 1288513,
+      "history": [
+        {
+          "epoch": 1,
+          "training_loss": 0.683477814800424,
+          "validation_loss": 0.6588384161893761,
+          "seconds": 26.003785166947637
+        },
+        {
+          "epoch": 2,
+          "training_loss": 0.6192125483913439,
+          "validation_loss": 0.6024348900990412,
+          "seconds": 26.428791459009517
+        },
+        {
+          "epoch": 3,
+          "training_loss": 0.5630033498301447,
+          "validation_loss": 0.5636721475560034,
+          "seconds": 25.468817458022386
+        },
+        {
+          "epoch": 4,
+          "training_loss": 0.5183530033964626,
+          "validation_loss": 0.5376946051402551,
+          "seconds": 25.428806042007636
+        },
+        {
+          "epoch": 5,
+          "training_loss": 0.48264773276389267,
+          "validation_loss": 0.5164623589898464,
+          "seconds": 26.26744712499203
+        },
+        {
+          "epoch": 6,
+          "training_loss": 0.4424669110683329,
+          "validation_loss": 0.4935115583003553,
+          "seconds": 25.95479891699506
+        }
+      ],
+      "test_metrics": {
+        "accuracy": 0.7904819520064529,
+        "precision": 0.7655677655677655,
+        "recall": 0.8396946564885496,
+        "f1": 0.8009197164207703,
+        "confusion_matrix": [
+          [
+            1830,
+            640
+          ],
+          [
+            399,
+            2090
+          ]
+        ],
+        "test_examples": 4959
+      },
+      "checkpoint": "rnn_best.pt"
+    },
+    "lstm": {
+      "best_epoch": 4,
+      "best_validation_loss": 0.3757225537117377,
+      "training_seconds": 195.74782808299642,
+      "test_inference_seconds": 0.9556509589892812,
+      "parameter_count": 1313473,
+      "history": [
+        {
+          "epoch": 1,
+          "training_loss": 0.6350716981403346,
+          "validation_loss": 0.545412870797961,
+          "seconds": 33.09957191697322
+        },
+        {
+          "epoch": 2,
+          "training_loss": 0.4588818835608072,
+          "validation_loss": 0.43640883574085687,
+          "seconds": 32.28010404203087
+        },
+        {
+          "epoch": 3,
+          "training_loss": 0.3694728053864864,
+          "validation_loss": 0.38056084700003895,
+          "seconds": 31.74627933301963
+        },
+        {
+          "epoch": 4,
+          "training_loss": 0.31529899407016154,
+          "validation_loss": 0.3757225537117377,
+          "seconds": 33.077395542000886
+        },
+        {
+          "epoch": 5,
+          "training_loss": 0.27875857857592123,
+          "validation_loss": 0.3814277462946787,
+          "seconds": 32.882190499978606
+        },
+        {
+          "epoch": 6,
+          "training_loss": 0.24032122357847652,
+          "validation_loss": 0.3844194848747107,
+          "seconds": 32.66163479204988
+        }
+      ],
+      "test_metrics": {
+        "accuracy": 0.8433151845130067,
+        "precision": 0.8144746509919177,
+        "recall": 0.8907191643230213,
+        "f1": 0.8508923431203224,
+        "confusion_matrix": [
+          [
+            1965,
+            505
+          ],
+          [
+            272,
+            2217
+          ]
+        ],
+        "test_examples": 4959
+      },
+      "checkpoint": "lstm_best.pt"
+    },
+    "gru": {
+      "best_epoch": 6,
+      "best_validation_loss": 0.319280235072017,
+      "training_seconds": 211.47084062499925,
+      "test_inference_seconds": 0.875012708012946,
+      "parameter_count": 1305153,
+      "history": [
+        {
+          "epoch": 1,
+          "training_loss": 0.6381768112147754,
+          "validation_loss": 0.5466610534915332,
+          "seconds": 37.129724957980216
+        },
+        {
+          "epoch": 2,
+          "training_loss": 0.4471122605531946,
+          "validation_loss": 0.4119595170934722,
+          "seconds": 35.88290395902004
+        },
+        {
+          "epoch": 3,
+          "training_loss": 0.3490865063617708,
+          "validation_loss": 0.3765747373673453,
+          "seconds": 34.970047332986724
+        },
+        {
+          "epoch": 4,
+          "training_loss": 0.29224425352011923,
+          "validation_loss": 0.3341950617787722,
+          "seconds": 33.99869508296251
+        },
+        {
+          "epoch": 5,
+          "training_loss": 0.24617584046846558,
+          "validation_loss": 0.3221225598349885,
+          "seconds": 34.76285991596524
+        },
+        {
+          "epoch": 6,
+          "training_loss": 0.20775226110410047,
+          "validation_loss": 0.319280235072017,
+          "seconds": 34.72559612500481
+        }
+      ],
+      "test_metrics": {
+        "accuracy": 0.8717483363581368,
+        "precision": 0.8728370221327968,
+        "recall": 0.8714343109682603,
+        "f1": 0.8721351025331725,
+        "confusion_matrix": [
+          [
+            2154,
+            316
+          ],
+          [
+            320,
+            2169
+          ]
+        ],
+        "test_examples": 4959
+      },
+      "checkpoint": "gru_best.pt"
+    }
+  },
+  "sample_predictions": {
+    "rnn": [
+      {
+        "review": "A thoughtful, beautifully acted film with a satisfying story.",
+        "predicted_sentiment": "positive",
+        "positive_probability": 0.7917795181274414
+      },
+      {
+        "review": "A dull and poorly written movie that I would not recommend.",
+        "predicted_sentiment": "negative",
+        "positive_probability": 0.10181820392608643
+      }
+    ],
+    "lstm": [
+      {
+        "review": "A thoughtful, beautifully acted film with a satisfying story.",
+        "predicted_sentiment": "positive",
+        "positive_probability": 0.7763853669166565
+      },
+      {
+        "review": "A dull and poorly written movie that I would not recommend.",
+        "predicted_sentiment": "negative",
+        "positive_probability": 0.16371269524097443
+      }
+    ],
+    "gru": [
+      {
+        "review": "A thoughtful, beautifully acted film with a satisfying story.",
+        "predicted_sentiment": "positive",
+        "positive_probability": 0.809566855430603
+      },
+      {
+        "review": "A dull and poorly written movie that I would not recommend.",
+        "predicted_sentiment": "negative",
+        "positive_probability": 0.07699623703956604
+      }
+    ]
+  }
+}

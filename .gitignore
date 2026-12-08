@@ -1,0 +1,16 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter and local tooling
+.ipynb_checkpoints/
+.DS_Store
+.idea/
+.vscode/
+
+# Local dataset and model checkpoints
+/IMDB Dataset.csv
+/results/*_best.pt
