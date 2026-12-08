@@ -5,6 +5,8 @@ reviews as positive or negative. It compares a Vanilla RNN, LSTM, and GRU
 using identical data splits, validation-based early stopping, and a held-out
 test set.
 
+**Built by Gautam.**
+
 ## Problem
 
 Given a movie review, predict its binary sentiment. This project focuses on
